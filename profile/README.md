@@ -1,5 +1,7 @@
 # AVSuite
 
+[![maintained by Neo-Desktop](https://raw.githubusercontent.com/Neo-Desktop/Neo-Desktop/main/brand/neo-desktop-tag.svg)](https://github.com/Neo-Desktop)
+
 <a href="https://github.com/avsuite-go/ffmpeg"><img src="https://raw.githubusercontent.com/avsuite-go/brand/main/ffmpeg-go/gopher.svg" alt="The ffmpeg-go gopher, with headphones and a play button" height="180"></a>
 <a href="https://github.com/avsuite-go/picturemagic"><img src="https://raw.githubusercontent.com/avsuite-go/brand/main/picturemagic/gopher.svg" alt="The PictureMagic gopher, with a top hat, a picture and a magic wand" height="180"></a>
 
